@@ -1,8 +1,7 @@
 # Projeto: Dashboard de Análise de Clientes
 
-## Integrantes
-- Nome do integrante 1: ______________________________
-- Nome do integrante 2: ______________________________
+## Integrante
+- Bernardo de Brito
 
 ## Tema e objetivo
 Tema: análise de dados de clientes.
