@@ -1,0 +1,51 @@
+﻿ID,Nome,Idade,Gasto Mensal,Gênero,Estado,Data de Cadastro
+1,Ana Souza,56,34967.0,M,SP,2023-01-15
+2,Carlos Lima,32,44925.0,M,SC,2023-05-30
+3,Maria Melo,38,2422.0,F,PR,2023-03-10
+4,João Silva,36,30257.0,F,RJ,2023-02-20
+5,Juliana Dias,28,682.0,M,MG,2023-01-15
+6,Lucas Rocha,53,6144.0,F,RJ,2023-01-15
+7,Paula Reis,20,33638.0,F,PR,2023-05-30
+8,Ricardo Sousa,19,36298.0,F,SP,2023-04-25
+9,Amanda Costa,47,29293.0,M,SP,2023-03-10
+10,Fernanda Alves,38,8464.0,F,PR,2023-04-25
+11,Marcos Pinto,39,2422.0,não informado,SP,2023-03-10
+12,Bruno Santos,42,33503.0,F,SP,2023-04-25
+13,Letícia Moreira,59,2422.0,F,MG,2023-01-15
+14,Thiago Nunes,33,2927.0,F,SP,2023-03-10
+15,Vanessa Freitas,64,45807.0,M,PE,2023-01-15
+16,Diego Martins,61,2422.0,F,SP,2023-01-15
+17,Roberta Lopes,20,18715.0,F,PR,2023-02-20
+18,Gustavo Ramos,24,23783.0,M,MG,2023-01-15
+19,Patrícia Souza,56,2010.0,M,SC,2023-01-15
+20,Pedro Henrique,38,19544.0,F,RJ,2023-02-20
+21,Camila Andrade,26,3670.0,F,SP,2023-05-30
+22,Rafael Vieira,19,4831.0,F,AM,2023-01-15
+23,Isabela Moura,64,1620.0,M,BA,2023-01-15
+24,Leonardo Almeida,61,17005.0,não informado,PE,2023-04-25
+25,Tatiane Mendes,64,2730.0,F,RJ,2023-05-30
+26,Felipe Barbosa,34,1578.0,M,SP,2023-02-20
+27,Alessandra Costa,57,2515.0,M,RJ,2023-03-10
+28,Rodrigo Cardoso,23,35246.0,F,RS,2023-04-25
+29,Larissa Ribeiro,21,15897.0,não informado,RJ,2023-01-15
+30,Eduardo Campos,35,33454.0,M,BA,2023-05-30
+31,Natália Ferreira,51,2422.0,F,RJ,2023-05-30
+32,Fernando Rocha,53,19435.0,F,AM,2023-02-20
+33,Cíntia Dias,32,43626.0,não informado,RS,2023-01-15
+34,Cláudio Oliveira,40,5746.0,M,BA,2023-05-30
+35,Jéssica Monteiro,57,9328.0,M,SP,2023-03-10
+36,Sérgio Mendes,62,28299.0,M,MG,2023-03-10
+37,Bianca Duarte,41,4830.0,M,SC,2023-04-25
+38,Renato Lima,62,4448.0,F,SP,2023-04-25
+39,Érica Santos,32,12873.0,M,SP,2023-05-30
+40,Hugo Almeida,38,510.0,M,AM,2023-05-30
+41,Juliana Rios,41,2422.0,M,SC,2023-05-30
+42,Bruno Carvalho,25,13492.0,F,SP,2023-04-25
+43,Débora Matos,28,2422.0,M,MG,2023-05-30
+44,Samuel Tavares,25,23203.0,M,MG,2023-04-25
+45,Elaine Gonçalves,50,2422.0,F,SC,2023-03-10
+46,César Moreira,59,32289.0,M,RJ,2023-01-15
+47,Tatiane Lopes,38,47306.0,M,SP,2023-05-30
+48,Fábio Assis,26,12236.0,M,SP,2023-05-30
+49,Viviane Nunes,51,25179.0,M,MG,2023-04-25
+50,Robson Lima,40,37048.0,M,SC,2023-05-30
